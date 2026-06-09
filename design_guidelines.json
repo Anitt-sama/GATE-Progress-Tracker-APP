@@ -1,0 +1,95 @@
+{
+  "theme": "dark",
+  "archetype": "Archetype 2: The Performance Pro",
+  "design_philosophy": "A high-performance, serious, data-dense command center for an elite GATE student aiming for AIR < 250. Prioritizes information density, functional clarity, and stark visual contrast. Tactical minimalism with sharp edges and clear status indicators.",
+  "colors": {
+    "background": "#0A0A0A",
+    "surface": "#141414",
+    "surface_hover": "#1F1F1F",
+    "border": "#27272A",
+    "primary": "#007AFF",
+    "primary_foreground": "#FFFFFF",
+    "text_primary": "#FFFFFF",
+    "text_secondary": "#A1A1AA",
+    "text_tertiary": "#71717A",
+    "status": {
+      "success": "#34C759",
+      "warning": "#FFCC00",
+      "danger": "#FF3B30",
+      "info": "#007AFF"
+    }
+  },
+  "typography": {
+    "primary_font": "Chivo",
+    "secondary_font": "IBM Plex Sans",
+    "mono_font": "JetBrains Mono",
+    "heading_style": "Tracking-tight, high-weight (800/900), uppercase for overlines.",
+    "body_style": "High legibility, tabular nums for data tables.",
+    "sizes": {
+      "h1": "text-4xl sm:text-5xl font-black tracking-tighter",
+      "h2": "text-2xl sm:text-3xl font-bold tracking-tight",
+      "h3": "text-xl sm:text-2xl font-bold tracking-tight",
+      "h4": "text-lg sm:text-xl font-semibold",
+      "body": "text-base font-medium",
+      "small": "text-sm font-medium",
+      "micro": "text-xs font-semibold tracking-wider uppercase",
+      "kpi_value": "text-4xl sm:text-5xl font-black tracking-tighter tabular-nums"
+    }
+  },
+  "layout": {
+    "spacing_scale": "Tailwind standard, but using dense padding inside cards (p-4 to p-6) and wide gaps (gap-6) between major sections.",
+    "grid_system": {
+      "type": "Control Room Grid",
+      "base": "grid-cols-1 md:grid-cols-3 lg:grid-cols-4",
+      "gap": "gap-4 md:gap-6",
+      "kpi_row": "col-span-1",
+      "main_chart": "col-span-1 lg:col-span-2",
+      "sidebar_list": "col-span-1 row-span-2"
+    },
+    "alignment": "Left-align dense content and tables. Center-align empty states."
+  },
+  "components": {
+    "card": {
+      "style": "Flat background (bg-zinc-900), 1px border (border-zinc-800), rounded-md (max 8px radius). No soft shadows.",
+      "hover": "Slight lift (-translate-y-0.5) and border color darkens/lightens."
+    },
+    "button": {
+      "primary": "Solid primary color, sharp/slightly rounded corners, high contrast text.",
+      "secondary": "Transparent background, 1px border, hover to solid muted."
+    },
+    "progress_bar": {
+      "style": "Sharp corners, un-rounded, clear color mapping based on status (Red/Yellow/Green)."
+    },
+    "table": {
+      "style": "Dense, monospace tabular nums, subtle row borders, hover highlights."
+    },
+    "badge": {
+      "style": "Small, uppercase, high contrast background with 10% opacity, solid text color."
+    }
+  },
+  "motion": {
+    "hover": "Fast and snappy transitions (duration-150 ease-out).",
+    "entrance": "Staggered fade-in for list items and grid cards.",
+    "charts": "Recharts default animations, keep them quick."
+  },
+  "icons_and_assets": {
+    "icon_library": "@phosphor-icons/react",
+    "icon_style": "Duotone or bold/fill depending on active state. Clear, recognizable metaphors.",
+    "image_urls": []
+  },
+  "accessibility": {
+    "contrast": "Ensure all text meets minimum 4.5:1 ratio. Text over colored badges must be legible.",
+    "focus": "focus:ring-2 focus:ring-primary focus:outline-none",
+    "testing": "All interactive elements must have 'data-testid' attribute using kebab-case role-based naming."
+  },
+  "instructions_to_main_agent": [
+    "Use Tailwind CSS for all styling. Do not write custom CSS unless absolutely necessary.",
+    "Use Shadcn UI for basic interactive components (Select, Dialog, Tabs, Calendar), but heavily customize them to match the 'Performance Pro' aesthetic (dark, flat, sharp).",
+    "Use Recharts for all charts (Mock trend, completion bars, weightage vs completion, PYQ accuracy).",
+    "Ensure the layout is highly responsive. The dashboard should stack neatly on mobile into a single column.",
+    "Implement tabular-nums for all numerical data in tables and KPIs to ensure vertical alignment.",
+    "Status colors (Green/Yellow/Red) should be used judiciously to highlight what needs attention without making the UI look like a Christmas tree. Use muted versions for backgrounds and solid versions for text/borders.",
+    "Install required fonts (Chivo and IBM Plex Sans) via Google Fonts in index.html or global css.",
+    "Install @phosphor-icons/react for icons."
+  ]
+}

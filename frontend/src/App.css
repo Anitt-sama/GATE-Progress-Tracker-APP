@@ -1,34 +1,46 @@
-.App-logo {
-    height: 40vmin;
-    pointer-events: none;
+/* GATE ME 2027 Tracker — Performance Pro dark theme */
+.App {
+  min-height: 100vh;
+  background: #0A0A0A;
+  color: #FFFFFF;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-    .App-logo {
-        animation: App-logo-spin infinite 20s linear;
-    }
+.tabular {
+  font-variant-numeric: tabular-nums;
 }
 
-.App-header {
-    background-color: #0f0f10;
-    min-height: 100vh;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    font-size: calc(10px + 2vmin);
-    color: white;
+.sharp-bar {
+  border-radius: 0;
 }
 
-.App-link {
-    color: #61dafb;
+/* Status colors as utilities */
+.text-success { color: #34C759; }
+.text-warning { color: #FFCC00; }
+.text-danger  { color: #FF3B30; }
+.text-info    { color: #007AFF; }
+
+.bg-success-10 { background: rgba(52, 199, 89, 0.12); }
+.bg-warning-10 { background: rgba(255, 204, 0, 0.12); }
+.bg-danger-10  { background: rgba(255, 59, 48, 0.12); }
+.bg-info-10    { background: rgba(0, 122, 255, 0.12); }
+
+.border-success-30 { border-color: rgba(52, 199, 89, 0.35); }
+.border-warning-30 { border-color: rgba(255, 204, 0, 0.35); }
+.border-danger-30  { border-color: rgba(255, 59, 48, 0.35); }
+.border-info-30    { border-color: rgba(0, 122, 255, 0.35); }
+
+/* Subtle grid overlay for hero areas */
+.grid-noise {
+  background-image:
+    linear-gradient(rgba(255,255,255,0.02) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255,255,255,0.02) 1px, transparent 1px);
+  background-size: 24px 24px;
 }
 
-@keyframes App-logo-spin {
-    from {
-        transform: rotate(0deg);
-    }
-    to {
-        transform: rotate(360deg);
-    }
-}
+/* Custom scrollbar */
+::-webkit-scrollbar { width: 10px; height: 10px; }
+::-webkit-scrollbar-track { background: #0A0A0A; }
+::-webkit-scrollbar-thumb { background: #27272A; border-radius: 0; }
+::-webkit-scrollbar-thumb:hover { background: #3F3F46; }
+
+::selection { background: #007AFF; color: #FFFFFF; }
